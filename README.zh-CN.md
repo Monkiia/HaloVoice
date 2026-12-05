@@ -61,7 +61,7 @@
 3. **选择**源语言和目标语言
 4. **点击「开始会话」**（START SESSION），然后直接开口说话
 
-> 想把翻译后的声音直接接进 Discord、OBS、Zoom 等应用，可以在应用内顺手装一个虚拟音频驱动（可选）。
+> 想在 Discord、OBS 或 Zoom 中把 HaloVoice 用作麦克风，可以[下载 Windows 或 Apple 芯片 Mac 的桌面安装包](https://github.com/Monkiia/HaloVoice/releases/tag/desktop-2026-12-05)。安装包自带虚拟音频驱动。
 
 ## 应用集成
 

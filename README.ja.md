@@ -61,7 +61,7 @@
 3. 入力言語と翻訳先の言語を**選択**
 4. **「セッション開始」をクリック**（START SESSION）。あとは話すだけ
 
-> Discord、OBS、Zoomなどのアプリとシームレスに連携したい場合は、アプリ内からHaloVoice仮想オーディオドライバーをインストールできます（任意）。
+> Discord、OBS、Zoom で HaloVoice をマイクとして使うには、[Windows または Apple シリコン搭載 Mac 用のインストーラ](https://github.com/Monkiia/HaloVoice/releases/tag/desktop-2026-12-05)をダウンロードしてください。仮想オーディオドライバも一緒にインストールされます。
 
 ## アプリ連携
 
