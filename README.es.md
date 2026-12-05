@@ -61,7 +61,7 @@
 3. **Selecciona** tu idioma de origen y tu idioma objetivo
 4. **Haz clic en «INICIAR SESIÓN»** (START SESSION) y empieza a hablar
 
-> Si quieres integrarlo sin complicaciones con apps como Discord, OBS o Zoom, instala el controlador de audio virtual HaloVoice desde la propia app (es opcional).
+> Para usar HaloVoice como micrófono en Discord, OBS o Zoom, [descarga el instalador para Windows o Mac con chip de Apple](https://github.com/Monkiia/HaloVoice/releases/tag/desktop-2026-12-05). El instalador incluye el controlador de audio virtual.
 
 ## Integraciones
 
